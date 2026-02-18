@@ -1,0 +1,19 @@
+# Package names used in this project (no versions)
+# Install with: pip install -r requirements-names.txt
+
+numpy
+pandas
+scipy
+librosa
+soundfile
+audioread
+tqdm
+tensorflow
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+streamlit
+groq
+pillow
